@@ -1,10 +1,3 @@
-Boa — então vamos deixar **nível GitHub de verdade (padrão projeto open-source)**.
-Esse abaixo já está estruturado como README profissional: capa, sumário clicável, seções bem separadas e leitura fluida.
-
-> 👉 **Só copiar tudo e colar no `README.md`** (apague o antigo inteiro).
-
----
-
 # 🧾 Order Management System
 
 <p align="center">

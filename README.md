@@ -1,67 +1,66 @@
-📦 Order Management System (Java OOP Project)
+🧾 Order Management System
 
-Sistema de gerenciamento de pedidos desenvolvido em Java com foco na aplicação prática de Programação Orientada a Objetos (POO), modelagem de domínio e organização em camadas.
+Sistema de gerenciamento de pedidos desenvolvido em Java com foco em Programação Orientada a Objetos (POO), modelagem de domínio e organização de código.
 
-📖 Sobre o Projeto
+<p align="center"> Projeto acadêmico voltado para prática real de conceitos fundamentais de desenvolvimento orientado a objetos. </p>
+🚀 Demonstração
 
-Este projeto simula um sistema simples de pedidos via console, permitindo:
+O sistema roda via console e permite:
 
 Cadastro de cliente
 
 Criação de pedido
 
-Definição de status do pedido
-
 Adição de múltiplos produtos
+
+Definição de status do pedido
 
 Cálculo automático do valor total
 
-Geração de resumo completo da ordem
-
-O objetivo principal foi aplicar corretamente conceitos fundamentais de POO, priorizando organização, responsabilidade das classes e clareza na modelagem.
+Impressão de resumo completo da ordem
 
 🧠 Conceitos Aplicados
 
-✔ Programação Orientada a Objetos
+Programação Orientada a Objetos
 
-✔ Encapsulamento
+Encapsulamento
 
-✔ Composição
+Associação entre classes
 
-✔ Associação entre classes
+Composição
 
-✔ Delegação de responsabilidades
+Delegação de responsabilidades
 
-✔ Enum para controle de estado
+Modularização em pacotes
 
-✔ Modularização em pacotes
+Uso de Enums
 
-✔ Uso de ArrayList
+Sobrescrita de toString()
 
-✔ Manipulação de datas com LocalDate e LocalDateTime
+ArrayList
 
-✔ Sobrescrita do método toString()
+LocalDate e LocalDateTime
 
-✔ Uso de StringBuilder para construção de saída formatada
+StringBuilder
 
 🏗️ Estrutura do Projeto
-src/
+src
 │
-├── application/
+├── application
 │   └── Program.java
 │
-├── entities/
+├── entities
 │   ├── Cliente.java
 │   ├── Ordem.java
 │   ├── ItemOrdem.java
 │   └── Produto.java
 │
-└── entities/enums/
+└── entities/enums
     └── StatusOrdem.java
-🧩 Modelagem das Classes
-🔹 Cliente
+🧩 Modelagem
+Cliente
 
-Responsável por armazenar:
+Armazena:
 
 Nome
 
@@ -69,75 +68,73 @@ Email
 
 Data de nascimento
 
-🔹 Produto
+Produto
 
-Representa o produto com:
+Representa um produto contendo:
 
 Nome
 
 Preço
 
-🔹 ItemOrdem
+ItemOrdem
 
-Representa um item dentro do pedido:
+Item pertencente a um pedido:
+
+Produto
 
 Quantidade
 
-Preço
+Subtotal calculado
 
-Produto associado
+Ordem
 
-Contém método para cálculo do subtotal.
+Classe central do sistema:
 
-🔹 Ordem
+Responsável por:
 
-Classe principal do domínio:
+Gerenciar itens
+
+Calcular total
+
+Gerar resumo do pedido
+
+Contém:
 
 Data do pedido
 
-Status (Enum)
+Status
 
 Cliente
 
 Lista de itens
 
-Responsável por:
+StatusOrdem (Enum)
 
-Adicionar/remover itens
-
-Calcular valor total
-
-Gerar resumo completo da ordem
-
-🔹 StatusOrdem (Enum)
-
-Controla o estado do pedido:
+Controle de estado do pedido:
 
 PENDING_PAYMENT
-
 PROCESSING
-
 SHIPPED
-
 DELIVERED
-
-Uso de Enum garante maior segurança e padronização do estado do sistema.
-
 ▶️ Como Executar
-
-Clone o repositório:
-
+1️⃣ Clonar repositório
 git clone https://github.com/seu-usuario/seu-repositorio.git
+2️⃣ Abrir na IDE
 
-Abra o projeto em sua IDE (Eclipse, IntelliJ, VS Code etc.)
+Pode ser executado em:
 
-Execute a classe:
+IntelliJ
+
+Eclipse
+
+VS Code
+
+3️⃣ Executar
+
+Rodar a classe:
 
 Program.java
-
-Siga as instruções no console.
-
-📌 Exemplo de Execução
+💻 Exemplo de Execução
 Enter client data:
 Name: Maria Silva
 Email: maria@gmail.com
@@ -156,9 +153,7 @@ Enter product data:
 Product name: Mouse
 Product price: 50.00
 Quantity: 2
-
-Saída final:
-
+Saída:
 ORDER SUMMARY:
 Order moment: 20/02/2026 14:35:12
 Order status: PROCESSING
@@ -169,21 +164,21 @@ TV, $1200.00, Quantity: 1, Subtotal: $1200.00
 Mouse, $50.00, Quantity: 2, Subtotal: $100.00
 
 Total price: $1300.00
-🎯 Objetivo do Projeto
+🎯 Objetivo
 
-Este projeto foi desenvolvido como prática de:
+O projeto foi desenvolvido para praticar:
 
 Modelagem orientada a objetos
 
-Organização em pacotes
-
 Separação de responsabilidades
 
-Construção de um mini domínio de negócio real
+Organização em camadas
 
-A ideia não foi apenas "fazer funcionar", mas estruturar o código como um sistema profissional.
+Construção de um pequeno domínio de negócio
 
-🚀 Possíveis Melhorias Futuras
+Mais do que apenas funcionar, a proposta foi estruturar o código como um sistema real.
+
+🔮 Melhorias Futuras
 
 Validação de entrada de dados
 
@@ -193,11 +188,17 @@ Persistência em arquivo ou banco de dados
 
 Interface gráfica
 
-Versão com Spring Boot (API REST)
+API REST com Spring Boot
 
-Testes unitários com JUnit
+Testes unitários (JUnit)
 
 👨‍💻 Autor
 
 Pedro Augusto Ribeiro Ferreira
-Estudante de programação focado em Java e desenvolvimento orientado a objetos.
+
+Estudante de programação focado em Java e desenvolvimento backend.
+
+⭐ Contribuição
+
+Sugestões e feedbacks são muito bem-vindos!
+Se você gostou do projeto, considere dar uma ⭐ no repositório.
